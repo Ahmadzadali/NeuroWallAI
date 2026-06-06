@@ -1,0 +1,1 @@
+# NeuroWallAI — core package

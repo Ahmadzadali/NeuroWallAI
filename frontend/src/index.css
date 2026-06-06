@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(56, 189, 248, 0.35) transparent;
+  }
+
+  body {
+    @apply overflow-x-hidden;
+    background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(56, 189, 248, 0.12), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 100%, rgba(244, 63, 94, 0.08), transparent),
+      #05080f;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-xl border border-cyber-border bg-cyber-card backdrop-blur-xl shadow-glass;
+  }
+
+  .glass-panel-hover {
+    @apply glass-panel transition-all duration-300 hover:border-cyan-400/30 hover:shadow-glow;
+  }
+
+  .neon-text-blue {
+    text-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+  }
+
+  .neon-text-red {
+    text-shadow: 0 0 12px rgba(244, 63, 94, 0.6);
+  }
+
+  .grid-bg {
+    background-image: linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}

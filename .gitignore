@@ -1,0 +1,16 @@
+venv/
+dataset/
+.venv/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+*.joblib
+*.keras
+dataset/processed/*.npy
+models/*.json
+.DS_Store
+.vscode/
+*.log
